@@ -1,3 +1,3 @@
-Welcome to the Windows-Lokaverkefni Dagbók!
+Welcome to the Windows-Lokaverkefni Dagbók!<br>
 <br>
 17.4.2018 - 
