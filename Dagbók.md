@@ -7,7 +7,7 @@ Helgi - Gera ip tölu, Setja upp server 1 og server 2<br>
 ***20.4.2018***<br>
 Við kláruðum að tengja tvo serverana saman og færðum tölvurnar yfir á domaininu og við löguðum vandamálin okkar sem við skildum eftir 17.4.18<br>
 Jónas - Færa tölvur á domain
-Helgi - Tengja saman servera
+Helgi - Tengja saman servera<br>
 ***24.4.2018***<br>
 Við settum upp google chrome og löguðu kennara heimasvæði.<br>
 Jónas - Laga kennara heimasvæði, setja upp google chrome.
