@@ -5,6 +5,10 @@ Við byrjuðum á að plana serverinn. Geir skemmti allt og þurftum við að ge
 Jónas - Setja upp Github repository<br>
 Helgi - Gera ip tölu, Setja upp server 1 og server 2<br>
 ***20.4.2018***<br>
-Við kláruðum að tengja tvo serverana saman<br>
-og færðum tölvurnar yfir á domaininu<br>
-og við löguðum vandamálin okkar sem við skildum eftir 17.4.18<br>
+Við kláruðum að tengja tvo serverana saman og færðum tölvurnar yfir á domaininu og við löguðum vandamálin okkar sem við skildum eftir 17.4.18<br>
+Jónas - Færa tölvur á domain
+Helgi - Tengja saman servera
+***24.4.2018***<br>
+Við settum upp google chrome og löguðu kennara heimasvæði.<br>
+Jónas - Laga kennara heimasvæði, setja upp google chrome.
+Helgi - Kvóti á kennara heimasvæði, google chrome GPO.
