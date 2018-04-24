@@ -10,5 +10,5 @@ Jónas - Færa tölvur á domain
 Helgi - Tengja saman servera<br>
 ***24.4.2018***<br>
 Við settum upp google chrome og löguðu kennara heimasvæði.<br>
-Jónas - Laga kennara heimasvæði, setja upp google chrome.
+Jónas - Laga kennara heimasvæði, setja upp google chrome.<br>
 Helgi - Kvóti á kennara heimasvæði, google chrome GPO.
