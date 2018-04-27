@@ -1,0 +1,1 @@
+Hafa suma kennarar sem Verkefna stjóri yfir deild & setja sér GPO/OU yfir þá.<br>
