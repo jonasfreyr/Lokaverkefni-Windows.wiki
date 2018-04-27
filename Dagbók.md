@@ -12,3 +12,5 @@ Helgi - Tengja saman servera<br>
 Við settum upp google chrome og löguðu kennara heimasvæði.<br>
 Jónas - Laga kennara heimasvæði, setja upp google chrome.<br>
 Helgi - Kvóti á kennara heimasvæði, google chrome GPO.
+***27.4.2017***<br>
+Helgi - Setti Administrator réttindi á kennarana í win8 vélina lokaði á Internet explorer á alla notendum byrjaði að fikta smá að búa til prentara
