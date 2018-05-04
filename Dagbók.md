@@ -16,4 +16,4 @@ Helgi - Kvóti á kennara heimasvæði, google chrome GPO.<br>
 Helgi - Setti Administrator réttindi á kennarana í win8 vélina lokaði á Internet explorer á alla notendum byrjaði að fikta smá að búa til prentara<br>
 ***4.5.2017***<br>
 Helgi - Var að vensenast með BGinfo og kom því í gang og þurfti að fara fyrr.<br>
-Jónas - Gerði stærðfræi, íslensku, ensku drifin, setti upp prentarana og gerði logon hours fyrir nemendur.
+Jónas - Gerði stærðfræi, íslensku, ensku drifin, setti upp prentarana og gerði logon hours fyrir nemendur. Setti líka upp Brackets.
