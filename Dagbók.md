@@ -13,4 +13,7 @@ Við settum upp google chrome og löguðu kennara heimasvæði.<br>
 Jónas - Laga kennara heimasvæði, setja upp google chrome.<br>
 Helgi - Kvóti á kennara heimasvæði, google chrome GPO.<br>
 ***27.4.2017***<br>
-Helgi - Setti Administrator réttindi á kennarana í win8 vélina lokaði á Internet explorer á alla notendum byrjaði að fikta smá að búa til prentara
+Helgi - Setti Administrator réttindi á kennarana í win8 vélina lokaði á Internet explorer á alla notendum byrjaði að fikta smá að búa til prentara<br>
+***4.5.2017***<br>
+Helgi - Var að vensenast með BGinfo og kom því í gang og þurfti að fara fyrr.<br>
+Jónas - Gerði stærðfræi, íslensku, ensku drifin, setti upp prentarana og gerði logon hours fyrir nemendur.
